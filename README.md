@@ -213,3 +213,14 @@ Quick checks:
   ```bash
   .venv/bin/streamlit run app.py --server.port 8502
   ```
+---
+
+## ⚠️ Disclaimer
+
+This application is for **educational and research purposes only**. It is intended to demonstrate a programming workflow and is **not a substitute for professional medical advice, diagnosis, or treatment**.
+
+- **Not a Diagnostic Tool:** The risk scores and analysis provided by this app are based on simplified clinical rules and should not be used to make medical decisions.
+- **Consult a Professional:** Always seek the advice of a physician or other qualified health provider with any questions you may have regarding a medical condition.
+- **Accuracy:** While every effort is made to ensure the logic reflects common standards, the authors do not guarantee the accuracy or reliability of the results.
+
+---
