@@ -1,3 +1,7 @@
 streamlit
 pydantic
 pytest
+streamlit
+pydantic
+pytest
+plotly
